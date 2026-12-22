@@ -45,4 +45,4 @@ The code is under the Apache License 2.0 (see `LICENSE`). The built-in word list
 
 ## Word list credits
 
-The word list is built from the OpenOffice en_US and en_GB spelling dictionaries, which are covered by the LGPL (Kevin Atkinson, Geoff Kuenning, David Bartlett, Andrew Brown and others), plus common names from the Wikipedia word list in [zxcvbn](https://github.com/dropbox/zxcvbn).
+The word list is built from the OpenOffice en_US and en_GB spelling dictionaries, which are covered by the LGPL (Kevin Atkinson, Geoff Kuenning, David Bartlett, Andrew Brown and others), plus common names from the Wikipedia word list.
