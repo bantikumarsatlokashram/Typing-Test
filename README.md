@@ -4,7 +4,19 @@ A free-typing speed test that looks like a red typewriter. Type anything you lik
 
 It is one HTML file. It works offline and needs no installation: open `index.html` in a browser.
 
-**Try it:** https://bantikumarsatlokashram.github.io/Typing-Test/
+### [▶ Try it now](https://bantikumarsatlokashram.github.io/Typing-Test/)
+
+[![Typing on the red typewriter while speed, WPM and accuracy update live](images/typing.gif)](https://bantikumarsatlokashram.github.io/Typing-Test/)
+
+## Beat your best and celebrate
+
+![A new record: the result appears, a New best stamp lands and paper confetti flies](images/new-record.gif)
+
+## Track your progress
+
+<img src="images/profile.png" width="640" alt="Profile page with tests finished, days in a row, target speed, progress chart and recent tests">
+
+The name and scores in these pictures are sample data.
 
 ## Features
 
